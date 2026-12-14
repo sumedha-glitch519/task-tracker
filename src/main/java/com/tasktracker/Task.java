@@ -20,7 +20,7 @@ public class Task {
   public String getTask(){
     return task;
   }
-  public String getStatus(){
+  public String getStat(){
     return status;
   }
 }
